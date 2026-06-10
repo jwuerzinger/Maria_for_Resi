@@ -1,0 +1,22 @@
+# pixi-managed environment (rebuilt from pixi.lock with `pixi install`)
+.pixi/
+
+# Keep pixi.lock committed — it pins exact versions so everyone gets the same setup.
+
+# Generated output from example.py
+example_tod.png
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Jupyter notebook checkpoints (auto-saved by JupyterLab)
+.ipynb_checkpoints/
+
+# macOS Finder metadata
+.DS_Store
+
+# VSCode: keep the shared project config, ignore any personal/local files
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json

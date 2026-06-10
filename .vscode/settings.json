@@ -1,0 +1,8 @@
+{
+  // Point VSCode at the pixi environment's Python. The Python + Jupyter
+  // extensions then offer it as a kernel for .ipynb files automatically
+  // (ipykernel is installed in the env).
+  // ${workspaceFolder} keeps this portable: every `pixi install` recreates
+  // .pixi/envs/default in the same spot. (Path is bin/python — macOS/Linux/WSL.)
+  "python.defaultInterpreterPath": "${workspaceFolder}/.pixi/envs/default/bin/python"
+}

@@ -1,0 +1,8 @@
+{
+  // VSCode prompts to install these when the folder is opened.
+  // Python: detects the pixi environment. Jupyter: runs .ipynb notebooks.
+  "recommendations": [
+    "ms-python.python",
+    "ms-toolsai.jupyter"
+  ]
+}
