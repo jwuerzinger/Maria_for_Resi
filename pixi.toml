@@ -1,0 +1,41 @@
+[project]
+name = "maria-for-resi"
+version = "0.1.0"
+description = "Praktikum starter: simulating telescope observations with maria"
+channels = ["conda-forge"]
+# Apple-Silicon Mac, Linux, and WSL (WSL counts as linux-64).
+# Intel Macs (osx-64) are intentionally left out — recent PyTorch has no Intel-Mac wheels.
+platforms = ["osx-arm64", "linux-64"]
+
+[tasks]
+# Quick "does my setup work?" check — runs the starter simulation.
+example = "python example.py"
+# Launch JupyterLab to follow maria's tutorial notebooks.
+lab = "jupyter lab"
+
+[dependencies]
+python = "3.11.*"
+# maria's heavy/compiled scientific stack, installed as prebuilt conda-forge binaries.
+# (Pulling these from PyPI tries to compile scipy from source and fails without a Fortran
+#  compiler; conda-forge ships ready-made binaries for both osx-arm64 and linux-64.)
+numpy = ">=2"
+scipy = "*"
+astropy = "*"
+healpy = "*"
+h5py = "*"
+matplotlib = "*"
+pandas = "*"
+dask = "*"
+jax = "*"
+pytorch = "*"
+reproject = "*"
+requests = "*"
+tqdm = "*"
+arrow = "*"
+# Notebook tooling for maria's tutorials.
+jupyterlab = "*"
+ipykernel = "*"
+
+[pypi-dependencies]
+# maria itself comes from PyPI; its dependencies above are already satisfied by conda-forge.
+maria = "*"
