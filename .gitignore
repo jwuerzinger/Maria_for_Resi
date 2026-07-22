@@ -20,3 +20,6 @@ __pycache__/
 .vscode/*
 !.vscode/settings.json
 !.vscode/extensions.json
+
+# Large raw MUSTANG-2 FITS data - too large for git, kept local-only
+mustang_tods/
